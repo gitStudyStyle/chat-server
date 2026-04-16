@@ -1,0 +1,30 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 7
+    },
+    "auditLog": "/home/stylecom/workspace/metahub_integrated_be/log/.f096ed8c8e56d2a6a8532ec231c025591bcd228f-audit.json",
+    "files": [
+        {
+            "date": 1674632128674,
+            "name": "/home/stylecom/workspace/metahub_integrated_be/log/2023-01-25_api.log",
+            "hash": "44ea9695f7e98dc05e8a874991cb0e14a4776f12a91f9c562723f3ab486e11cc"
+        },
+        {
+            "date": 1674793387383,
+            "name": "/home/stylecom/workspace/metahub_integrated_be/log/2023-01-27_api.log",
+            "hash": "8e711acb1b87641fa2fdf256d743ac69fd9935ed7eaaf5c68ef0041ec2f04ee3"
+        },
+        {
+            "date": 1674897175775,
+            "name": "/home/stylecom/workspace/metahub_integrated_be/log/2023-01-28_api.log",
+            "hash": "d9e4e9a7ad65fdf8cdab209d4057af6d2961cebcab507b12e565a3b8e1a40bc2"
+        },
+        {
+            "date": 1674960623416,
+            "name": "/home/stylecom/workspace/metahub_integrated_be/log/2023-01-29_api.log",
+            "hash": "3343671f7ef76c1b1e7a742eed02e4382a7db3d182ee10325ffdd365fe8b6764"
+        }
+    ],
+    "hashType": "sha256"
+}
